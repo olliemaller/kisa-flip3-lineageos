@@ -1,0 +1,7 @@
+# Kisa Flip 3: the hinge sends F10 when closed and F11 when opened
+key 66    F8
+key 68    SLEEP
+key 87    WAKEUP
+key 114   VOLUME_DOWN
+key 115   VOLUME_UP
+key 116   POWER

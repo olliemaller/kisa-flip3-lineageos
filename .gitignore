@@ -1,0 +1,7 @@
+# Never commit phone backups or firmware: they hold the IMEI and other people's code.
+*.img
+*.xz
+*.so
+backup/files/
+front-clock/art/
+build.prop.*
