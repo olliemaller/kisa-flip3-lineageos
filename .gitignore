@@ -5,3 +5,13 @@
 backup/files/
 front-clock/art/
 build.prop.*
+
+# Secrets: never commit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p8
+*.p12
+secrets.yaml
